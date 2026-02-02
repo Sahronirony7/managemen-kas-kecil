@@ -19,6 +19,7 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        //
+      
+        \App\Models\CashTransaction::observe(\App\Observers\CashTransactionObserver::class);
     }
 }
